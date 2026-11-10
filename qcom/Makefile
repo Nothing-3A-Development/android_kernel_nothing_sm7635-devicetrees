@@ -6,6 +6,8 @@
 
 add-overlays = $(foreach o,$1,$(foreach b,$2,$(eval $(basename $b)-$(basename $o)-dtbs = $b $o) $(basename $b)-$(basename $o).dtb))
 
+ifneq ($(CONFIG_NOTHING_IS_ASTEROIDS), y)
+
 # pineapple-dtb-y is list of DTBs to install when doing non-overlay build
 # pineapple-overlays-dtb-y is list of DTBs and DTBOs to install when doing overlay-supported build
 # see DTB_TYPES from scripts/Makefile.dtbinst and install_dtbs from build.config.msm.common
@@ -761,6 +763,16 @@ sdmsteppeauto-dtb-$(CONFIG_ARCH_SA6155) += \
 sdmsteppeauto-overlays-dtb-$(CONFIG_ARCH_SA6155) += $(SA6155_BOARDS) $(SA6155P_BOARDS) $(SA6155_BASE_DTB) $(SA6155P_BASE_DTB)
 
 dtb-y += $(sdmsteppeauto-dtb-y)
+
+else
+
+ASTEROIDS_BASE_DTB += volcano.dtb volcano6p.dtb volcanop.dtb
+ASTEROIDS_BOARDS += asteroids-overlay.dtbo
+ASTEROIDS_BOARDS += asteroids-pro-overlay.dtbo
+
+dtb-y += $(ASTEROIDS_BASE_DTB) $(ASTEROIDS_BOARDS)
+
+endif
 
 always-y        := $(dtb-y)
 subdir-y        := $(dts-dirs)

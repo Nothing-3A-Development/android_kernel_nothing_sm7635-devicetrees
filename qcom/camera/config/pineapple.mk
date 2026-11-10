@@ -14,4 +14,9 @@ dtbo-$(CONFIG_ARCH_VOLCANO)     += volcano-camera-fp1-fp2.dtbo
 dtbo-$(CONFIG_ARCH_VOLCANO)     += volcano-camera-qrd.dtbo
 dtbo-$(CONFIG_ARCH_VOLCANO)     += volcano-camera-sensor-mtp.dtbo
 dtbo-$(CONFIG_ARCH_VOLCANO)     += volcano-camera-sensor-idp.dtbo
+ifneq ($(CONFIG_NOTHING_IS_ASTEROIDS), y)
 dtbo-$(CONFIG_ARCH_VOLCANO)     += volcano-camera-sensor-qrd.dtbo
+else
+dtbo-$(CONFIG_ARCH_VOLCANO)     += asteroids-camera-sensor.dtbo
+dtbo-$(CONFIG_ARCH_VOLCANO)     += asteroids-pro-camera-sensor.dtbo
+endif
