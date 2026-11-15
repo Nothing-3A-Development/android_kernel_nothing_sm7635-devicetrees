@@ -103,15 +103,15 @@
 &dsi_rm69220_amoled_120hz_vid_boe {
 	qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
 
-	qcom,dsi-supported-dfps-list = <120 90 60 30>;
+	qcom,dsi-supported-dfps-list = <120 90 60>;
 	qcom,mdss-dsi-pan-enable-dynamic-fps;
 	qcom,mdss-dsi-pan-fps-update = "dfps_immediate_porch_mode_both_hv_porch";
-	qcom,dsi-dfps-hfp-list = <36 36 36 1124>;
-	qcom,dsi-dfps-hbp-list = <36 36 36 36>;
-	qcom,dsi-dfps-hpw-list = <4 4 4 4>;
-	qcom,dsi-dfps-vbp-list = <52 52 52 52>;
-	qcom,dsi-dfps-vfp-list = <72 888 2556 72>;
-	qcom,dsi-dfps-vpw-list = <4 4 4 4>;
+	qcom,dsi-dfps-hfp-list = <36 36 36>;
+	qcom,dsi-dfps-hbp-list = <36 36 36>;
+	qcom,dsi-dfps-hpw-list = <4 4 4>;
+	qcom,dsi-dfps-vbp-list = <52 52 52>;
+	qcom,dsi-dfps-vfp-list = <72 888 2556>;
+	qcom,dsi-dfps-vpw-list = <4 4 4>;
 
 	qcom,esd-check-enabled;
 	qcom,mdss-dsi-panel-status-check-mode = "reg_read";
@@ -136,15 +136,15 @@
 &dsi_rm69220_amoled_120hz_vid_vxn {
 	qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
 
-	qcom,dsi-supported-dfps-list = <120 90 60 30>;
+	qcom,dsi-supported-dfps-list = <120 90 60>;
 	qcom,mdss-dsi-pan-enable-dynamic-fps;
 	qcom,mdss-dsi-pan-fps-update = "dfps_immediate_porch_mode_both_hv_porch";
-	qcom,dsi-dfps-hfp-list = <48 48 48 1140>;
-	qcom,dsi-dfps-hbp-list = <24 24 24 24>;
-	qcom,dsi-dfps-hpw-list = <4 4 4 4>;
-	qcom,dsi-dfps-vbp-list = <16 16 16 16>;
-	qcom,dsi-dfps-vfp-list = <108 948 2628 108>;
-	qcom,dsi-dfps-vpw-list = <4 4 4 4>;
+	qcom,dsi-dfps-hfp-list = <48 48 48>;
+	qcom,dsi-dfps-hbp-list = <24 24 24>;
+	qcom,dsi-dfps-hpw-list = <4 4 4>;
+	qcom,dsi-dfps-vbp-list = <16 16 16>;
+	qcom,dsi-dfps-vfp-list = <108 948 2628>;
+	qcom,dsi-dfps-vpw-list = <4 4 4>;
 
 	qcom,esd-check-enabled;
 	qcom,mdss-dsi-panel-status-check-mode = "reg_read";
@@ -191,15 +191,15 @@
 &dsi_nt37706a_amoled_120hz_vid_boe {
 	qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
 
-	qcom,dsi-supported-dfps-list = <120 90 60 30>;
+	qcom,dsi-supported-dfps-list = <120 90 60>;
 	qcom,mdss-dsi-pan-enable-dynamic-fps;
 	qcom,mdss-dsi-pan-fps-update = "dfps_immediate_porch_mode_both_hv_porch";
-	qcom,dsi-dfps-hfp-list = <33 33 33 1172>;
-	qcom,dsi-dfps-hbp-list = <10 10 10 10>;
-	qcom,dsi-dfps-hpw-list = <10 10 10 10>;
-	qcom,dsi-dfps-vbp-list = <46 46 46 46>;
-	qcom,dsi-dfps-vfp-list = <76 1024 2920 76>;
-	qcom,dsi-dfps-vpw-list = <2 2 2 2>;
+	qcom,dsi-dfps-hfp-list = <33 33 33>;
+	qcom,dsi-dfps-hbp-list = <10 10 10>;
+	qcom,dsi-dfps-hpw-list = <10 10 10>;
+	qcom,dsi-dfps-vbp-list = <46 46 46>;
+	qcom,dsi-dfps-vfp-list = <76 1024 2920>;
+	qcom,dsi-dfps-vpw-list = <2 2 2>;
 	qcom,mdss-dsi-panel-status-check-mode = "reg_read";
 	qcom,mdss-dsi-panel-status-command = [06 01 00 01 00 00 01 0a];
 	qcom,mdss-dsi-panel-status-command-state = "dsi_lp_mode";
@@ -222,15 +222,15 @@
 &dsi_nt37706a_amoled_120hz_vid_vxn {
 	qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
 
-	qcom,dsi-supported-dfps-list = <120 90 60 30>;
+	qcom,dsi-supported-dfps-list = <120 90 60>;
 	qcom,mdss-dsi-pan-enable-dynamic-fps;
 	qcom,mdss-dsi-pan-fps-update = "dfps_immediate_porch_mode_both_hv_porch";
-	qcom,dsi-dfps-hfp-list = <33 33 33 1172>;
-	qcom,dsi-dfps-hbp-list = <10 10 10 10>;
-	qcom,dsi-dfps-hpw-list = <10 10 10 10>;
-	qcom,dsi-dfps-vbp-list = <46 46 46 46>;
-	qcom,dsi-dfps-vfp-list = <76 1024 2920 76>;
-	qcom,dsi-dfps-vpw-list = <2 2 2 2>;
+	qcom,dsi-dfps-hfp-list = <33 33 33>;
+	qcom,dsi-dfps-hbp-list = <10 10 10>;
+	qcom,dsi-dfps-hpw-list = <10 10 10>;
+	qcom,dsi-dfps-vbp-list = <46 46 46>;
+	qcom,dsi-dfps-vfp-list = <76 1024 2920>;
+	qcom,dsi-dfps-vpw-list = <2 2 2>;
 
 	qcom,esd-check-enabled;
 	qcom,mdss-dsi-panel-status-check-mode = "reg_read";
