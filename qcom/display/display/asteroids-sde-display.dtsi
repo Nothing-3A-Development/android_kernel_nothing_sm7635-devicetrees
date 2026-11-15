@@ -1,6 +1,22 @@
 #include "volcano-sde-display.dtsi"
 #include "asteroids-sde-display-panels.dtsi"
 
+/*
+ * Spread the brightness slider evenly over the panel range. Userspace
+ * levels from the AOSP slider curve are mapped linearly to slider
+ * position, 0 to 3443 (the HBM transition). The HBM range is kept.
+ */
+#define ASTEROIDS_BL_REMAP_TABLE \
+	1 30  4 243  10 350 \
+	18 457  28 563  40 670  55 777 \
+	72 883  91 990  112 1097  136 1203 \
+	161 1310  189 1417  220 1523  252 1630 \
+	287 1736  326 1843  373 1950  428 2056 \
+	495 2163  573 2270  667 2376  779 2483 \
+	912 2590  1071 2696  1260 2803  1485 2910 \
+	1753 3016  2072 3123  2452 3230  2904 3336 \
+	3443 3443  4095 4095
+
 &sde_dp {
 	status = "ok";
 
@@ -153,6 +169,7 @@
 	qcom,mdss-dsi-bl-hbm-level = <4080>;
 	qcom,mdss-brightness-max-level = <4095>;
 	qcom,mdss-dsi-bl-inverted-dbv;
+	qcom,mdss-dsi-bl-remap-table = <ASTEROIDS_BL_REMAP_TABLE>;
 	qcom,platform-reset-gpio = <&tlmm 12 0>;
 };
 
@@ -164,6 +181,7 @@
 	qcom,mdss-dsi-bl-max-level = <4095>;
 	qcom,mdss-brightness-max-level = <4095>;
 	qcom,mdss-dsi-bl-inverted-dbv;
+	qcom,mdss-dsi-bl-remap-table = <ASTEROIDS_BL_REMAP_TABLE>;
 	qcom,platform-reset-gpio = <&tlmm 12 0>;
 };
 
@@ -175,6 +193,7 @@
 	qcom,mdss-dsi-bl-max-level = <4095>;
 	qcom,mdss-brightness-max-level = <4095>;
 	qcom,mdss-dsi-bl-inverted-dbv;
+	qcom,mdss-dsi-bl-remap-table = <ASTEROIDS_BL_REMAP_TABLE>;
 	qcom,platform-reset-gpio = <&tlmm 12 0>;
 };
 
@@ -186,6 +205,7 @@
 	qcom,mdss-dsi-bl-max-level = <4095>;
 	qcom,mdss-brightness-max-level = <4095>;
 	qcom,mdss-dsi-bl-inverted-dbv;
+	qcom,mdss-dsi-bl-remap-table = <ASTEROIDS_BL_REMAP_TABLE>;
 	qcom,platform-reset-gpio = <&tlmm 12 0>;
 };
 
@@ -197,6 +217,7 @@
 	qcom,mdss-dsi-bl-max-level = <4095>;
 	qcom,mdss-brightness-max-level = <4095>;
 	qcom,mdss-dsi-bl-inverted-dbv;
+	qcom,mdss-dsi-bl-remap-table = <ASTEROIDS_BL_REMAP_TABLE>;
 	qcom,platform-reset-gpio = <&tlmm 12 0>;
 };
 
